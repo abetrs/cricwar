@@ -1,0 +1,1 @@
+"""CricWAR backend package."""

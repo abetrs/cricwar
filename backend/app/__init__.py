@@ -1,0 +1,1 @@
+"""CricWAR FastAPI application package."""
